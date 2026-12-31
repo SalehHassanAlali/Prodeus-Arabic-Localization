@@ -13,9 +13,6 @@
   <a href="https://www.prodeusgame.com/">
     <img src="https://img.shields.io/badge/الموقع_الرسمي-ProdeusGame.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white" alt="الموقع الرسمي للعبة Prodeus" />
   </a>
-  <a href="https://www.boundingboxsoftware.com/">
-    <img src="https://img.shields.io/badge/المطور-Bounding_Box_Software-263238?style=for-the-badge" alt="موقع المطور" />
-  </a>
 </p>
 
 <p align="center">
@@ -50,7 +47,6 @@
 
 - 🎮 **صفحة الشراء على Steam:** [https://store.steampowered.com/app/964800/Prodeus/](https://store.steampowered.com/app/964800/Prodeus/)
 - 🌐 **الموقع الرسمي للعبة:** [https://www.prodeusgame.com/](https://www.prodeusgame.com/)
-- 🏢 **الموقع الرسمي للمطور (Bounding Box Software):** [https://www.boundingboxsoftware.com/](https://www.boundingboxsoftware.com/)
 
 ---
 
